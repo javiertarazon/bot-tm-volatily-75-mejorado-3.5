@@ -1,0 +1,11 @@
+phase,asset_type,symbol,total_pnl,profit_factor,win_rate,total_trades,max_drawdown_pct,result_file
+sample,forex,AUDJPY,-1526.7536809206285,0.6019477505276424,0.3153846153846154,130,15.456440570502,D:\javie\bot nueva estarategia\bots\resultados\screening\screen_forex_01_AUDJPY_quick_20260301_024138.json
+sample,forex,AUDUSD,-258.55600000000413,0.8860776002608369,0.4117647058823529,85,5.80602413232205,D:\javie\bot nueva estarategia\bots\resultados\screening\screen_forex_02_AUDUSD_quick_20260301_024138.json
+sample,forex,NZDUSD,-397.440999999988,0.8618999138266508,0.4380952380952381,105,10.203267957342742,D:\javie\bot nueva estarategia\bots\resultados\screening\screen_forex_03_NZDUSD_quick_20260301_024138.json
+sample,forex,USDJPY,379.6071549797689,1.1046930196410971,0.46153846153846156,143,4.698457473477081,D:\javie\bot nueva estarategia\bots\resultados\screening\screen_forex_04_USDJPY_quick_20260301_024138.json
+sample,forex,GBPJPY,-1170.0985634961307,0.7283413005821442,0.37267080745341613,161,15.788107642933946,D:\javie\bot nueva estarategia\bots\resultados\screening\screen_forex_05_GBPJPY_quick_20260301_024138.json
+optimized,forex,USDJPY,-573.7125583600064,0.5843061188502775,0.41935483870967744,62,6.05753991739846,D:\javie\bot nueva estarategia\bots\resultados\screening\opt_forex_01_USDJPY_standard_20260301_024138.json
+optimized,forex,AUDUSD,-522.5159999999814,0.41331866207067075,0.30303030303030304,33,5.2507422995789,D:\javie\bot nueva estarategia\bots\resultados\screening\opt_forex_02_AUDUSD_standard_20260301_024138.json
+optimized,forex,NZDUSD,-180.26399999998648,0.8560628563215649,0.4339622641509434,53,6.060818247200606,D:\javie\bot nueva estarategia\bots\resultados\screening\opt_forex_03_NZDUSD_standard_20260301_024138.json
+optimized,forex,GBPJPY,-606.9782186841749,0.8217026175882925,0.36,125,11.877022785190643,D:\javie\bot nueva estarategia\bots\resultados\screening\opt_forex_04_GBPJPY_standard_20260301_024138.json
+optimized,forex,AUDJPY,-1240.3015184799187,0.615102214413749,0.3391304347826087,115,12.73852814407366,D:\javie\bot nueva estarategia\bots\resultados\screening\opt_forex_05_AUDJPY_standard_20260301_024138.json

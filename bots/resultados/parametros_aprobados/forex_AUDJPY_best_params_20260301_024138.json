@@ -1,0 +1,64 @@
+{
+  "symbol": "AUDJPY",
+  "asset_type": "forex",
+  "generated_at": "2026-03-01T04:42:39.383168+00:00",
+  "windows": {
+    "train": {
+      "start_date": "2024-11-04",
+      "end_date": "2025-04-02"
+    },
+    "validation": {
+      "start_date": "2025-04-03",
+      "end_date": "2025-08-30"
+    },
+    "test": {
+      "start_date": "2025-08-31",
+      "end_date": "2026-02-26"
+    }
+  },
+  "best_params_from_train": {
+    "min_space_pips": 10.0,
+    "sl_buffer_pips": 3.0,
+    "rr_target": 2.2,
+    "min_rr": 1.0,
+    "sl_lookback_m15": 2,
+    "rsi_long_max": 70.0,
+    "rsi_short_min": 25.0,
+    "max_gap_pips_m5": 1.0,
+    "max_hold_m5_bars": 72
+  },
+  "train_metrics": {
+    "total_trades": 109,
+    "winning_trades": 56,
+    "losing_trades": 53,
+    "win_rate": 0.5137614678899083,
+    "total_pnl": 1413.3749191446423,
+    "profit_factor": 1.5602996882267544,
+    "max_drawdown_pct": 3.149312457419393,
+    "return_pct": 14.133749191446423,
+    "final_balance": 11413.374919144642
+  },
+  "validation_metrics": {
+    "total_trades": 98,
+    "winning_trades": 45,
+    "losing_trades": 53,
+    "win_rate": 0.45918367346938777,
+    "total_pnl": 438.22009311974216,
+    "profit_factor": 1.1804947018836753,
+    "max_drawdown_pct": 2.782350033230439,
+    "return_pct": 4.382200931197422,
+    "final_balance": 10438.220093119742
+  },
+  "backtest_metrics": {
+    "total_trades": 115,
+    "winning_trades": 39,
+    "losing_trades": 76,
+    "win_rate": 0.3391304347826087,
+    "total_pnl": -1240.3015184799187,
+    "profit_factor": 0.615102214413749,
+    "max_drawdown_pct": 12.73852814407366,
+    "return_pct": -12.403015184799187,
+    "final_balance": 8759.698481520081
+  },
+  "source_result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_05_AUDJPY_standard_20260301_024138.json"
+}

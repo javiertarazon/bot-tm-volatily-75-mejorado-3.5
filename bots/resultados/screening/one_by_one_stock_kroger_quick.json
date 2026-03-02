@@ -1,0 +1,86 @@
+{
+  "strategy": "forex_heikin_ashi_multi_temporalidad",
+  "symbol": "KROGER",
+  "generated_at": "2026-03-01T02:57:55.664664+00:00",
+  "split_integrity": {
+    "train_validation_no_overlap": true,
+    "validation_test_no_overlap": true
+  },
+  "windows": {
+    "train": {
+      "start_date": "2024-10-24",
+      "end_date": "2025-03-31"
+    },
+    "validation": {
+      "start_date": "2025-04-01",
+      "end_date": "2025-08-31"
+    },
+    "test": {
+      "start_date": "2025-09-01",
+      "end_date": "2026-02-27"
+    }
+  },
+  "config": {
+    "symbol": "KROGER",
+    "risk_per_trade": 0.005,
+    "min_space_pips": 25.0,
+    "sl_buffer_pips": 5.0,
+    "rr_target": 1.8,
+    "min_rr": 1.2,
+    "sl_lookback_m15": 3,
+    "rsi_long_max": 70.0,
+    "rsi_short_min": 30.0,
+    "max_gap_pips_m5": 1.0,
+    "max_hold_m5_bars": 72,
+    "allowed_hours_utc": "13,14,15,16,17,18,19,20",
+    "tune_profile": "quick",
+    "min_trades_train": 8,
+    "equity_max_notional_leverage": 1.0
+  },
+  "best_params_from_train": {
+    "min_space_pips": 25.0,
+    "sl_buffer_pips": 5.0,
+    "rr_target": 1.8,
+    "min_rr": 1.2,
+    "sl_lookback_m15": 3,
+    "rsi_long_max": 70.0,
+    "rsi_short_min": 30.0,
+    "max_gap_pips_m5": 1.0,
+    "max_hold_m5_bars": 72
+  },
+  "train_metrics": {
+    "total_trades": 0,
+    "winning_trades": 0,
+    "losing_trades": 0,
+    "win_rate": 0.0,
+    "total_pnl": 0.0,
+    "profit_factor": 0.0,
+    "max_drawdown_pct": 0.0,
+    "return_pct": 0.0,
+    "final_balance": 10000.0
+  },
+  "validation_metrics": {
+    "total_trades": 0,
+    "winning_trades": 0,
+    "losing_trades": 0,
+    "win_rate": 0.0,
+    "total_pnl": 0.0,
+    "profit_factor": 0.0,
+    "max_drawdown_pct": 0.0,
+    "return_pct": 0.0,
+    "final_balance": 10000.0
+  },
+  "backtest_metrics": {
+    "total_trades": 0,
+    "winning_trades": 0,
+    "losing_trades": 0,
+    "win_rate": 0.0,
+    "total_pnl": 0.0,
+    "profit_factor": 0.0,
+    "max_drawdown_pct": 0.0,
+    "return_pct": 0.0,
+    "final_balance": 10000.0
+  },
+  "validation_trades": [],
+  "backtest_trades": []
+}

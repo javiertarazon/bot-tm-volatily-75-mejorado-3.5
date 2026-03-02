@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.eggs/
+dist/
+build/
+*.whl
+
+# Entornos virtuales
+venv*/
+nueva/
+**/venv310/
+**/venv311/
+.env
+*.local.env
+CREDENCIALES_DEMO.env
+CREDENCIALES_DEMO.local.env
+
+# Logs y datos temporales
+descarga_datos/logs/
+descarga_datos/data/
+bots/resultados/logs/
+*.log
+*.jsonl
+
+# Resultados de backtest grandes (mantener solo resúmenes)
+bots/resultados/*.json
+!bots/resultados/parametros_aprobados/
+!bots/resultados/screening/
+
+# IDE
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+
+# OS
+Thumbs.db
+.DS_Store
+
+# MetaTrader
+*.ex5
+*.set
+
+# Temporales diagnóstico
+tmp_*.py

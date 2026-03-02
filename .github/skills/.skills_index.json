@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "skills": [
+    {
+      "id": "algo-trading",
+      "name": "Experto en Trading Algorítmico",
+      "path": ".github/skills/algo-trading/SKILL.md",
+      "description": "Cubre análisis de estrategias, gestión de riesgo avanzada, integración ML, arquitectura de bots, criterios de rentabilidad y síntesis de estrategias.",
+      "triggers": [
+        "evaluar estrategia",
+        "profit factor",
+        "win rate",
+        "drawdown",
+        "cálculo de lotes",
+        "trailing stop",
+        "break-even",
+        "heikin ashi",
+        "ML trading",
+        "walk-forward",
+        "overfitting trading",
+        "arquitectura bot",
+        "live trader",
+        "risk management",
+        "sharpe ratio",
+        "volatility 75",
+        "bot forex",
+        "señal entrada"
+      ],
+      "agents": ["free-jt7"],
+      "created": "2026-03-01",
+      "updated": "2026-03-01"
+    }
+  ]
+}

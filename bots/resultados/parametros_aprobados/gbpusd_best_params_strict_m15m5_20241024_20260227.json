@@ -1,0 +1,65 @@
+{
+  "strategy": "forex_heikin_ashi_multi_temporalidad",
+  "symbol": "GBPUSD",
+  "saved_at": "2026-03-01T00:10:41.769770+00:00",
+  "reason": "rentable_backtest_strict_m15_m5_non_overlap",
+  "windows": {
+    "train": {
+      "start_date": "2024-10-24",
+      "end_date": "2025-03-31"
+    },
+    "validation": {
+      "start_date": "2025-04-01",
+      "end_date": "2025-08-31"
+    },
+    "test": {
+      "start_date": "2025-09-01",
+      "end_date": "2026-02-27"
+    }
+  },
+  "best_params_from_train": {
+    "min_space_pips": 2.0,
+    "sl_buffer_pips": 4.0,
+    "rr_target": 1.7,
+    "min_rr": 1.0,
+    "sl_lookback_m15": 2,
+    "rsi_long_max": 75.0,
+    "rsi_short_min": 25.0,
+    "max_gap_pips_m5": 3.0,
+    "max_hold_m5_bars": 96
+  },
+  "train_metrics": {
+    "total_trades": 112,
+    "winning_trades": 36,
+    "losing_trades": 76,
+    "win_rate": 0.32142857142857145,
+    "total_pnl": -1218.4949999998953,
+    "profit_factor": 0.6290561212840919,
+    "max_drawdown_pct": 14.17313784451707,
+    "return_pct": -12.184949999998954,
+    "final_balance": 8781.505000000105
+  },
+  "validation_metrics": {
+    "total_trades": 94,
+    "winning_trades": 45,
+    "losing_trades": 49,
+    "win_rate": 0.4787234042553192,
+    "total_pnl": 297.53600000002734,
+    "profit_factor": 1.1327023856779186,
+    "max_drawdown_pct": 4.561849130536126,
+    "return_pct": 2.9753600000002733,
+    "final_balance": 10297.536000000027
+  },
+  "backtest_metrics": {
+    "total_trades": 103,
+    "winning_trades": 54,
+    "losing_trades": 49,
+    "win_rate": 0.5242718446601942,
+    "total_pnl": 1349.8789999999844,
+    "profit_factor": 1.6439402179098423,
+    "max_drawdown_pct": 2.1117077051383637,
+    "return_pct": 13.498789999999843,
+    "final_balance": 11349.878999999984
+  },
+  "source_result_file": "d:\\javie\\bot nueva estarategia\\bots\\resultados\\forex_heikin_ashi_mt_gbpusd_20241024_20260227_strict_m15m5.json"
+}

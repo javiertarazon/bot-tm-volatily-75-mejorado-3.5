@@ -1,0 +1,836 @@
+{
+  "generated_at": "2026-03-01T02:41:38.305864+00:00",
+  "requested_types": [
+    "forex"
+  ],
+  "results": {
+    "forex": {
+      "rule": {
+        "train_days": 150,
+        "valid_days": 150,
+        "test_days": 180,
+        "sample_pool": 12,
+        "top_optimize": 5
+      },
+      "sample_pool": 5,
+      "candidate_count": 12,
+      "sampled_count": 5,
+      "sampled_ok": 5,
+      "top_optimized_target": 5,
+      "sample_runs": [
+        {
+          "symbol": "AUDJPY",
+          "asset_type": "forex",
+          "volatility_score": 0.03433866002934431,
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_01_AUDJPY_quick_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: AUDJPY\n  Validation: trades=114 wr=43.86% pnl=274.79 pf=1.09 dd=5.14%\n  Backtest:   trades=130 wr=31.54% pnl=-1526.75 pf=0.60 dd=15.46%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_01_AUDJPY_quick_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "AUDJPY",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 6.0,
+              "sl_buffer_pips": 2.0,
+              "rr_target": 1.7,
+              "min_rr": 1.0,
+              "sl_lookback_m15": 2,
+              "rsi_long_max": 75.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 3.0,
+              "max_hold_m5_bars": 96
+            },
+            "train_metrics": {
+              "total_trades": 124,
+              "winning_trades": 62,
+              "losing_trades": 62,
+              "win_rate": 0.5,
+              "total_pnl": 1089.77860038556,
+              "profit_factor": 1.3523715942953483,
+              "max_drawdown_pct": 4.484863234342738,
+              "return_pct": 10.897786003855598,
+              "final_balance": 11089.77860038556
+            },
+            "validation_metrics": {
+              "total_trades": 114,
+              "winning_trades": 50,
+              "losing_trades": 64,
+              "win_rate": 0.43859649122807015,
+              "total_pnl": 274.7929782314859,
+              "profit_factor": 1.0949648089947306,
+              "max_drawdown_pct": 5.141409137420166,
+              "return_pct": 2.747929782314859,
+              "final_balance": 10274.792978231486
+            },
+            "backtest_metrics": {
+              "total_trades": 130,
+              "winning_trades": 41,
+              "losing_trades": 89,
+              "win_rate": 0.3153846153846154,
+              "total_pnl": -1526.7536809206285,
+              "profit_factor": 0.6019477505276424,
+              "max_drawdown_pct": 15.456440570502,
+              "return_pct": -15.267536809206286,
+              "final_balance": 8473.246319079371
+            }
+          }
+        },
+        {
+          "symbol": "AUDUSD",
+          "asset_type": "forex",
+          "volatility_score": 0.031452344759402256,
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_02_AUDUSD_quick_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: AUDUSD\n  Validation: trades=81 wr=32.10% pnl=-1171.56 pf=0.51 dd=12.27%\n  Backtest:   trades=85 wr=41.18% pnl=-258.56 pf=0.89 dd=5.81%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_02_AUDUSD_quick_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "AUDUSD",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 6.0,
+              "sl_buffer_pips": 2.0,
+              "rr_target": 1.3,
+              "min_rr": 1.0,
+              "sl_lookback_m15": 2,
+              "rsi_long_max": 75.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 3.0,
+              "max_hold_m5_bars": 96
+            },
+            "train_metrics": {
+              "total_trades": 87,
+              "winning_trades": 43,
+              "losing_trades": 44,
+              "win_rate": 0.4942528735632184,
+              "total_pnl": 416.52500000003056,
+              "profit_factor": 1.1944034761829407,
+              "max_drawdown_pct": 3.623416845973102,
+              "return_pct": 4.165250000000306,
+              "final_balance": 10416.52500000003
+            },
+            "validation_metrics": {
+              "total_trades": 81,
+              "winning_trades": 26,
+              "losing_trades": 55,
+              "win_rate": 0.32098765432098764,
+              "total_pnl": -1171.5649999999277,
+              "profit_factor": 0.506118895858639,
+              "max_drawdown_pct": 12.274549999999254,
+              "return_pct": -11.715649999999279,
+              "final_balance": 8828.435000000072
+            },
+            "backtest_metrics": {
+              "total_trades": 85,
+              "winning_trades": 35,
+              "losing_trades": 50,
+              "win_rate": 0.4117647058823529,
+              "total_pnl": -258.55600000000413,
+              "profit_factor": 0.8860776002608369,
+              "max_drawdown_pct": 5.80602413232205,
+              "return_pct": -2.5855600000000414,
+              "final_balance": 9741.443999999996
+            }
+          }
+        },
+        {
+          "symbol": "NZDUSD",
+          "asset_type": "forex",
+          "volatility_score": 0.02777292700533694,
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_03_NZDUSD_quick_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: NZDUSD\n  Validation: trades=91 wr=42.86% pnl=-375.55 pf=0.84 dd=7.69%\n  Backtest:   trades=105 wr=43.81% pnl=-397.44 pf=0.86 dd=10.20%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_03_NZDUSD_quick_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "NZDUSD",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 6.0,
+              "sl_buffer_pips": 2.0,
+              "rr_target": 1.3,
+              "min_rr": 0.9,
+              "sl_lookback_m15": 3,
+              "rsi_long_max": 75.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 3.0,
+              "max_hold_m5_bars": 96
+            },
+            "train_metrics": {
+              "total_trades": 84,
+              "winning_trades": 43,
+              "losing_trades": 41,
+              "win_rate": 0.5119047619047619,
+              "total_pnl": 750.92399999997,
+              "profit_factor": 1.4069894367151268,
+              "max_drawdown_pct": 3.02467783720456,
+              "return_pct": 7.509239999999699,
+              "final_balance": 10750.92399999997
+            },
+            "validation_metrics": {
+              "total_trades": 91,
+              "winning_trades": 39,
+              "losing_trades": 52,
+              "win_rate": 0.42857142857142855,
+              "total_pnl": -375.54999999997017,
+              "profit_factor": 0.8426936641841785,
+              "max_drawdown_pct": 7.690721563430161,
+              "return_pct": -3.7554999999997016,
+              "final_balance": 9624.45000000003
+            },
+            "backtest_metrics": {
+              "total_trades": 105,
+              "winning_trades": 46,
+              "losing_trades": 58,
+              "win_rate": 0.4380952380952381,
+              "total_pnl": -397.440999999988,
+              "profit_factor": 0.8618999138266508,
+              "max_drawdown_pct": 10.203267957342742,
+              "return_pct": -3.97440999999988,
+              "final_balance": 9602.559000000012
+            }
+          }
+        },
+        {
+          "symbol": "USDJPY",
+          "asset_type": "forex",
+          "volatility_score": 0.024657517100072784,
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_04_USDJPY_quick_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: USDJPY\n  Validation: trades=125 wr=41.60% pnl=-114.00 pf=0.96 dd=6.79%\n  Backtest:   trades=143 wr=46.15% pnl=379.61 pf=1.10 dd=4.70%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_04_USDJPY_quick_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "USDJPY",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 2.0,
+              "sl_buffer_pips": 2.0,
+              "rr_target": 1.7,
+              "min_rr": 1.0,
+              "sl_lookback_m15": 3,
+              "rsi_long_max": 75.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 3.0,
+              "max_hold_m5_bars": 96
+            },
+            "train_metrics": {
+              "total_trades": 143,
+              "winning_trades": 60,
+              "losing_trades": 83,
+              "win_rate": 0.4195804195804196,
+              "total_pnl": -59.72666081740499,
+              "profit_factor": 0.9839575384551685,
+              "max_drawdown_pct": 6.537799771805014,
+              "return_pct": -0.5972666081740499,
+              "final_balance": 9940.273339182595
+            },
+            "validation_metrics": {
+              "total_trades": 125,
+              "winning_trades": 52,
+              "losing_trades": 73,
+              "win_rate": 0.416,
+              "total_pnl": -113.99870631422164,
+              "profit_factor": 0.9637572892233093,
+              "max_drawdown_pct": 6.792543604167448,
+              "return_pct": -1.1399870631422164,
+              "final_balance": 9886.001293685778
+            },
+            "backtest_metrics": {
+              "total_trades": 143,
+              "winning_trades": 66,
+              "losing_trades": 77,
+              "win_rate": 0.46153846153846156,
+              "total_pnl": 379.6071549797689,
+              "profit_factor": 1.1046930196410971,
+              "max_drawdown_pct": 4.698457473477081,
+              "return_pct": 3.7960715497976887,
+              "final_balance": 10379.607154979769
+            }
+          }
+        },
+        {
+          "symbol": "GBPJPY",
+          "asset_type": "forex",
+          "volatility_score": 0.024563535262649636,
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_05_GBPJPY_quick_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: GBPJPY\n  Validation: trades=122 wr=38.52% pnl=-750.79 pf=0.78 dd=9.42%\n  Backtest:   trades=161 wr=37.27% pnl=-1170.10 pf=0.73 dd=15.79%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\screen_forex_05_GBPJPY_quick_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "GBPJPY",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 2.0,
+              "sl_buffer_pips": 4.0,
+              "rr_target": 1.7,
+              "min_rr": 0.9,
+              "sl_lookback_m15": 3,
+              "rsi_long_max": 75.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 3.0,
+              "max_hold_m5_bars": 96
+            },
+            "train_metrics": {
+              "total_trades": 135,
+              "winning_trades": 62,
+              "losing_trades": 73,
+              "win_rate": 0.45925925925925926,
+              "total_pnl": 488.8883907701256,
+              "profit_factor": 1.139059366170667,
+              "max_drawdown_pct": 3.9166567512019723,
+              "return_pct": 4.888883907701256,
+              "final_balance": 10488.888390770126
+            },
+            "validation_metrics": {
+              "total_trades": 122,
+              "winning_trades": 47,
+              "losing_trades": 75,
+              "win_rate": 0.38524590163934425,
+              "total_pnl": -750.7912618560295,
+              "profit_factor": 0.7797175413015242,
+              "max_drawdown_pct": 9.419797075808717,
+              "return_pct": -7.507912618560295,
+              "final_balance": 9249.20873814397
+            },
+            "backtest_metrics": {
+              "total_trades": 161,
+              "winning_trades": 60,
+              "losing_trades": 101,
+              "win_rate": 0.37267080745341613,
+              "total_pnl": -1170.0985634961307,
+              "profit_factor": 0.7283413005821442,
+              "max_drawdown_pct": 15.788107642933946,
+              "return_pct": -11.700985634961308,
+              "final_balance": 8829.90143650387
+            }
+          }
+        }
+      ],
+      "optimized_runs": [
+        {
+          "symbol": "USDJPY",
+          "asset_type": "forex",
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_01_USDJPY_standard_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: USDJPY\n  Validation: trades=60 wr=50.00% pnl=268.16 pf=1.26 dd=2.09%\n  Backtest:   trades=62 wr=41.94% pnl=-573.71 pf=0.58 dd=6.06%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_01_USDJPY_standard_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "USDJPY",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 15.0,
+              "sl_buffer_pips": 8.0,
+              "rr_target": 1.8,
+              "min_rr": 1.2,
+              "sl_lookback_m15": 4,
+              "rsi_long_max": 70.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 1.0,
+              "max_hold_m5_bars": 48
+            },
+            "train_metrics": {
+              "total_trades": 70,
+              "winning_trades": 37,
+              "losing_trades": 33,
+              "win_rate": 0.5285714285714286,
+              "total_pnl": 500.95361303415666,
+              "profit_factor": 1.3808717838848081,
+              "max_drawdown_pct": 3.919617910387259,
+              "return_pct": 5.009536130341567,
+              "final_balance": 10500.953613034157
+            },
+            "validation_metrics": {
+              "total_trades": 60,
+              "winning_trades": 30,
+              "losing_trades": 30,
+              "win_rate": 0.5,
+              "total_pnl": 268.1580346220708,
+              "profit_factor": 1.2593338123079485,
+              "max_drawdown_pct": 2.094445799465905,
+              "return_pct": 2.6815803462207075,
+              "final_balance": 10268.15803462207
+            },
+            "backtest_metrics": {
+              "total_trades": 62,
+              "winning_trades": 26,
+              "losing_trades": 36,
+              "win_rate": 0.41935483870967744,
+              "total_pnl": -573.7125583600064,
+              "profit_factor": 0.5843061188502775,
+              "max_drawdown_pct": 6.05753991739846,
+              "return_pct": -5.737125583600064,
+              "final_balance": 9426.287441639994
+            }
+          },
+          "saved_params_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\parametros_aprobados\\forex_USDJPY_best_params_20260301_024138.json"
+        },
+        {
+          "symbol": "AUDUSD",
+          "asset_type": "forex",
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_02_AUDUSD_standard_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: AUDUSD\n  Validation: trades=47 wr=40.43% pnl=-450.30 pf=0.53 dd=4.68%\n  Backtest:   trades=33 wr=30.30% pnl=-522.52 pf=0.41 dd=5.25%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_02_AUDUSD_standard_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "AUDUSD",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 15.0,
+              "sl_buffer_pips": 3.0,
+              "rr_target": 1.4,
+              "min_rr": 1.1,
+              "sl_lookback_m15": 4,
+              "rsi_long_max": 70.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 1.0,
+              "max_hold_m5_bars": 48
+            },
+            "train_metrics": {
+              "total_trades": 54,
+              "winning_trades": 28,
+              "losing_trades": 26,
+              "win_rate": 0.5185185185185185,
+              "total_pnl": 525.3940000000002,
+              "profit_factor": 1.5904630253989815,
+              "max_drawdown_pct": 1.4751884547571341,
+              "return_pct": 5.253940000000002,
+              "final_balance": 10525.394
+            },
+            "validation_metrics": {
+              "total_trades": 47,
+              "winning_trades": 19,
+              "losing_trades": 28,
+              "win_rate": 0.40425531914893614,
+              "total_pnl": -450.29599999999664,
+              "profit_factor": 0.5347076268121526,
+              "max_drawdown_pct": 4.682859999999964,
+              "return_pct": -4.502959999999966,
+              "final_balance": 9549.704000000003
+            },
+            "backtest_metrics": {
+              "total_trades": 33,
+              "winning_trades": 10,
+              "losing_trades": 23,
+              "win_rate": 0.30303030303030304,
+              "total_pnl": -522.5159999999814,
+              "profit_factor": 0.41331866207067075,
+              "max_drawdown_pct": 5.2507422995789,
+              "return_pct": -5.225159999999814,
+              "final_balance": 9477.484000000019
+            }
+          },
+          "saved_params_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\parametros_aprobados\\forex_AUDUSD_best_params_20260301_024138.json"
+        },
+        {
+          "symbol": "NZDUSD",
+          "asset_type": "forex",
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_03_NZDUSD_standard_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: NZDUSD\n  Validation: trades=42 wr=40.48% pnl=-282.64 pf=0.75 dd=5.17%\n  Backtest:   trades=53 wr=43.40% pnl=-180.26 pf=0.86 dd=6.06%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_03_NZDUSD_standard_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "NZDUSD",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 15.0,
+              "sl_buffer_pips": 3.0,
+              "rr_target": 1.4,
+              "min_rr": 1.1,
+              "sl_lookback_m15": 4,
+              "rsi_long_max": 70.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 1.0,
+              "max_hold_m5_bars": 72
+            },
+            "train_metrics": {
+              "total_trades": 43,
+              "winning_trades": 21,
+              "losing_trades": 22,
+              "win_rate": 0.4883720930232558,
+              "total_pnl": 501.32200000000375,
+              "profit_factor": 1.6301339902964045,
+              "max_drawdown_pct": 1.907321825585127,
+              "return_pct": 5.013220000000038,
+              "final_balance": 10501.322000000004
+            },
+            "validation_metrics": {
+              "total_trades": 42,
+              "winning_trades": 17,
+              "losing_trades": 25,
+              "win_rate": 0.40476190476190477,
+              "total_pnl": -282.64399999995476,
+              "profit_factor": 0.7499500154819606,
+              "max_drawdown_pct": 5.166843761250298,
+              "return_pct": -2.8264399999995473,
+              "final_balance": 9717.356000000045
+            },
+            "backtest_metrics": {
+              "total_trades": 53,
+              "winning_trades": 23,
+              "losing_trades": 30,
+              "win_rate": 0.4339622641509434,
+              "total_pnl": -180.26399999998648,
+              "profit_factor": 0.8560628563215649,
+              "max_drawdown_pct": 6.060818247200606,
+              "return_pct": -1.8026399999998648,
+              "final_balance": 9819.736000000014
+            }
+          },
+          "saved_params_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\parametros_aprobados\\forex_NZDUSD_best_params_20260301_024138.json"
+        },
+        {
+          "symbol": "GBPJPY",
+          "asset_type": "forex",
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_04_GBPJPY_standard_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: GBPJPY\n  Validation: trades=100 wr=39.00% pnl=-538.64 pf=0.80 dd=7.84%\n  Backtest:   trades=125 wr=36.00% pnl=-606.98 pf=0.82 dd=11.88%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_04_GBPJPY_standard_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "GBPJPY",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 5.0,
+              "sl_buffer_pips": 3.0,
+              "rr_target": 1.8,
+              "min_rr": 1.2,
+              "sl_lookback_m15": 2,
+              "rsi_long_max": 70.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 1.0,
+              "max_hold_m5_bars": 72
+            },
+            "train_metrics": {
+              "total_trades": 103,
+              "winning_trades": 49,
+              "losing_trades": 54,
+              "win_rate": 0.47572815533980584,
+              "total_pnl": 894.9847255401255,
+              "profit_factor": 1.3581081046452035,
+              "max_drawdown_pct": 3.0754719772740073,
+              "return_pct": 8.949847255401256,
+              "final_balance": 10894.984725540126
+            },
+            "validation_metrics": {
+              "total_trades": 100,
+              "winning_trades": 39,
+              "losing_trades": 61,
+              "win_rate": 0.39,
+              "total_pnl": -538.6421421389132,
+              "profit_factor": 0.8035494389476022,
+              "max_drawdown_pct": 7.842505914289104,
+              "return_pct": -5.386421421389132,
+              "final_balance": 9461.357857861087
+            },
+            "backtest_metrics": {
+              "total_trades": 125,
+              "winning_trades": 45,
+              "losing_trades": 80,
+              "win_rate": 0.36,
+              "total_pnl": -606.9782186841749,
+              "profit_factor": 0.8217026175882925,
+              "max_drawdown_pct": 11.877022785190643,
+              "return_pct": -6.069782186841749,
+              "final_balance": 9393.021781315825
+            }
+          },
+          "saved_params_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\parametros_aprobados\\forex_GBPJPY_best_params_20260301_024138.json"
+        },
+        {
+          "symbol": "AUDJPY",
+          "asset_type": "forex",
+          "windows": {
+            "train_start": "2024-11-04",
+            "train_end": "2025-04-02",
+            "valid_start": "2025-04-03",
+            "valid_end": "2025-08-30",
+            "test_start": "2025-08-31",
+            "test_end": "2026-02-26"
+          },
+          "result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_05_AUDJPY_standard_20260301_024138.json",
+          "run": {
+            "ok": true,
+            "returncode": 0,
+            "stdout": "Backtest completed (no overlap):\n  Symbol: AUDJPY\n  Validation: trades=98 wr=45.92% pnl=438.22 pf=1.18 dd=2.78%\n  Backtest:   trades=115 wr=33.91% pnl=-1240.30 pf=0.62 dd=12.74%\n  Output: D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_05_AUDJPY_standard_20260301_024138.json\n",
+            "stderr": ""
+          },
+          "metrics": {
+            "symbol": "AUDJPY",
+            "windows": {
+              "train": {
+                "start_date": "2024-11-04",
+                "end_date": "2025-04-02"
+              },
+              "validation": {
+                "start_date": "2025-04-03",
+                "end_date": "2025-08-30"
+              },
+              "test": {
+                "start_date": "2025-08-31",
+                "end_date": "2026-02-26"
+              }
+            },
+            "best_params_from_train": {
+              "min_space_pips": 10.0,
+              "sl_buffer_pips": 3.0,
+              "rr_target": 2.2,
+              "min_rr": 1.0,
+              "sl_lookback_m15": 2,
+              "rsi_long_max": 70.0,
+              "rsi_short_min": 25.0,
+              "max_gap_pips_m5": 1.0,
+              "max_hold_m5_bars": 72
+            },
+            "train_metrics": {
+              "total_trades": 109,
+              "winning_trades": 56,
+              "losing_trades": 53,
+              "win_rate": 0.5137614678899083,
+              "total_pnl": 1413.3749191446423,
+              "profit_factor": 1.5602996882267544,
+              "max_drawdown_pct": 3.149312457419393,
+              "return_pct": 14.133749191446423,
+              "final_balance": 11413.374919144642
+            },
+            "validation_metrics": {
+              "total_trades": 98,
+              "winning_trades": 45,
+              "losing_trades": 53,
+              "win_rate": 0.45918367346938777,
+              "total_pnl": 438.22009311974216,
+              "profit_factor": 1.1804947018836753,
+              "max_drawdown_pct": 2.782350033230439,
+              "return_pct": 4.382200931197422,
+              "final_balance": 10438.220093119742
+            },
+            "backtest_metrics": {
+              "total_trades": 115,
+              "winning_trades": 39,
+              "losing_trades": 76,
+              "win_rate": 0.3391304347826087,
+              "total_pnl": -1240.3015184799187,
+              "profit_factor": 0.615102214413749,
+              "max_drawdown_pct": 12.73852814407366,
+              "return_pct": -12.403015184799187,
+              "final_balance": 8759.698481520081
+            }
+          },
+          "saved_params_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\parametros_aprobados\\forex_AUDJPY_best_params_20260301_024138.json"
+        }
+      ]
+    }
+  }
+}

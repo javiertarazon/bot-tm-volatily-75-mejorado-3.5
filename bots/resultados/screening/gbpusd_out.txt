@@ -1,0 +1,5 @@
+Backtest completed (no overlap):
+  Symbol: GBPUSD
+  Validation: trades=39 wr=38.46% pnl=-264.81 pf=0.75 dd=4.90%
+  Backtest:   trades=35 wr=42.86% pnl=-151.04 pf=0.83 dd=3.80%
+  Output: D:\javie\bot nueva estarategia\bots\resultados\screening\opt_std_gbpusd.json

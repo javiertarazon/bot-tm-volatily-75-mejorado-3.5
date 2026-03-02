@@ -1,0 +1,5 @@
+Backtest completed (no overlap):
+  Symbol: BTCUSD
+  Validation: trades=44 wr=36.36% pnl=-29.10 pf=0.98 dd=4.52%
+  Backtest:   trades=31 wr=48.39% pnl=637.07 pf=1.91 dd=1.99%
+  Output: D:\javie\bot nueva estarategia\bots\resultados\screening\opt_std_btcusd.json

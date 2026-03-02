@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "D:\javie\bot nueva estarategia\bots\backtest_forex_heikin_ashi_mt.py", line 1103, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\javie\bot nueva estarategia\bots\backtest_forex_heikin_ashi_mt.py", line 1039, in main
+    tuned = bt.tune_params(windows["train"]["start"], windows["train"]["end"])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\javie\bot nueva estarategia\bots\backtest_forex_heikin_ashi_mt.py", line 824, in tune_params
+    out = self._simulate_window(train_start, train_end, params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\javie\bot nueva estarategia\bots\backtest_forex_heikin_ashi_mt.py", line 283, in _simulate_window
+    ho5, hc5 = heikin_ashi(o5, h5, l5, c5)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\javie\bot nueva estarategia\bots\backtest_forex_heikin_ashi_mt.py", line 97, in heikin_ashi
+    ho[i] = (ho[i - 1] + hc[i - 1]) / 2.0
+    ~~^^^
+KeyboardInterrupt

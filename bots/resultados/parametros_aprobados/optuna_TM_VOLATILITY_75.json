@@ -1,0 +1,625 @@
+{
+  "symbol": "TM_VOLATILITY_75",
+  "timestamp": "2026-03-01T11:44:29.979588+00:00",
+  "params_phase": {
+    "phase": "params",
+    "symbol": "TM_VOLATILITY_75",
+    "n_trials": 300,
+    "pareto_size": 28,
+    "best_params": {
+      "min_space_pips": 4.0,
+      "sl_buffer_pips": 7.5,
+      "rr_target": 1.7000000000000002,
+      "min_rr": 0.7,
+      "sl_lookback_m15": 2,
+      "rsi_long_max": 85.0,
+      "rsi_short_min": 40.0,
+      "max_gap_pips_m5": 14.5,
+      "max_hold_m5_bars": 36
+    },
+    "train_metrics": {
+      "total_trades": 210,
+      "winning_trades": 119,
+      "losing_trades": 91,
+      "win_rate": 0.5666666666666667,
+      "total_pnl": 2320.813160000009,
+      "profit_factor": 1.5652586015428527,
+      "max_drawdown_pct": 3.5838006110479688,
+      "return_pct": 23.208131600000087,
+      "final_balance": 12320.813160000009
+    },
+    "valid_metrics": {
+      "total_trades": 92,
+      "winning_trades": 44,
+      "losing_trades": 48,
+      "win_rate": 0.4782608695652174,
+      "total_pnl": -78.47711000000163,
+      "profit_factor": 0.9627222969154877,
+      "max_drawdown_pct": 3.5721591515319964,
+      "return_pct": -0.7847711000000164,
+      "final_balance": 9921.522889999998
+    },
+    "test_metrics": {
+      "total_trades": 144,
+      "winning_trades": 78,
+      "losing_trades": 66,
+      "win_rate": 0.5416666666666666,
+      "total_pnl": 1091.7191300000104,
+      "profit_factor": 1.3672518451079565,
+      "max_drawdown_pct": 4.753386676297086,
+      "return_pct": 10.917191300000104,
+      "final_balance": 11091.71913000001
+    },
+    "all_pareto": [
+      {
+        "params": {
+          "min_space_pips": 8.0,
+          "sl_buffer_pips": 7.0,
+          "rr_target": 1.4,
+          "min_rr": 0.7999999999999999,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 14.0,
+          "max_hold_m5_bars": 108
+        },
+        "objectives": {
+          "n_trades": 166.0,
+          "total_pnl": 2354.1697600000025,
+          "win_rate": 0.572289156626506
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.0,
+          "sl_buffer_pips": 7.5,
+          "rr_target": 1.7000000000000002,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 2,
+          "rsi_long_max": 85.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 14.5,
+          "max_hold_m5_bars": 36
+        },
+        "objectives": {
+          "n_trades": 210.0,
+          "total_pnl": 2320.813160000009,
+          "win_rate": 0.5666666666666667
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 5.0,
+          "sl_buffer_pips": 8.0,
+          "rr_target": 1.0,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 30.0,
+          "max_gap_pips_m5": 13.5,
+          "max_hold_m5_bars": 108
+        },
+        "objectives": {
+          "n_trades": 196.0,
+          "total_pnl": 1544.7170999999998,
+          "win_rate": 0.5867346938775511
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.0,
+          "sl_buffer_pips": 9.5,
+          "rr_target": 2.5,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 2,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 14.0,
+          "max_hold_m5_bars": 108
+        },
+        "objectives": {
+          "n_trades": 190.0,
+          "total_pnl": 2940.324699999981,
+          "win_rate": 0.531578947368421
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 7.5,
+          "sl_buffer_pips": 1.5,
+          "rr_target": 2.5,
+          "min_rr": 0.7999999999999999,
+          "sl_lookback_m15": 3,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 1.5,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 181.0,
+          "total_pnl": 2758.6899500000145,
+          "win_rate": 0.5580110497237569
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.0,
+          "sl_buffer_pips": 4.5,
+          "rr_target": 1.9,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 2,
+          "rsi_long_max": 85.0,
+          "rsi_short_min": 35.0,
+          "max_gap_pips_m5": 6.0,
+          "max_hold_m5_bars": 36
+        },
+        "objectives": {
+          "n_trades": 213.0,
+          "total_pnl": 2085.1610000000073,
+          "win_rate": 0.5446009389671361
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 5.0,
+          "sl_buffer_pips": 8.0,
+          "rr_target": 1.1,
+          "min_rr": 0.7999999999999999,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 2.5,
+          "max_hold_m5_bars": 252
+        },
+        "objectives": {
+          "n_trades": 164.0,
+          "total_pnl": 2151.2234300000127,
+          "win_rate": 0.5975609756097561
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 6.5,
+          "sl_buffer_pips": 3.5,
+          "rr_target": 1.0,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 3,
+          "rsi_long_max": 70.0,
+          "rsi_short_min": 35.0,
+          "max_gap_pips_m5": 1.0,
+          "max_hold_m5_bars": 252
+        },
+        "objectives": {
+          "n_trades": 198.0,
+          "total_pnl": 1479.5305999999891,
+          "win_rate": 0.5757575757575758
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 9.0,
+          "sl_buffer_pips": 9.5,
+          "rr_target": 1.0,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 30.0,
+          "max_gap_pips_m5": 14.0,
+          "max_hold_m5_bars": 108
+        },
+        "objectives": {
+          "n_trades": 194.0,
+          "total_pnl": 1640.783300000001,
+          "win_rate": 0.5927835051546392
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.5,
+          "sl_buffer_pips": 4.0,
+          "rr_target": 1.2,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 85.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 12.0,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 185.0,
+          "total_pnl": 2249.761779999986,
+          "win_rate": 0.5945945945945946
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.5,
+          "sl_buffer_pips": 8.0,
+          "rr_target": 1.0,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 2,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 20.0,
+          "max_gap_pips_m5": 14.5,
+          "max_hold_m5_bars": 36
+        },
+        "objectives": {
+          "n_trades": 229.0,
+          "total_pnl": 1024.467500000006,
+          "win_rate": 0.5458515283842795
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 1.0,
+          "sl_buffer_pips": 1.5,
+          "rr_target": 2.5,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 3,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 5.0,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 193.0,
+          "total_pnl": 2435.2659500000154,
+          "win_rate": 0.5492227979274611
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.0,
+          "sl_buffer_pips": 1.5,
+          "rr_target": 2.5,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 2,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 14.5,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 200.0,
+          "total_pnl": 2655.0504000000074,
+          "win_rate": 0.54
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.5,
+          "sl_buffer_pips": 8.0,
+          "rr_target": 1.0,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 2,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 20.0,
+          "max_gap_pips_m5": 8.0,
+          "max_hold_m5_bars": 36
+        },
+        "objectives": {
+          "n_trades": 225.0,
+          "total_pnl": 1132.377600000009,
+          "win_rate": 0.5511111111111111
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 7.5,
+          "sl_buffer_pips": 4.5,
+          "rr_target": 1.4,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 85.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 12.0,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 184.0,
+          "total_pnl": 2260.256459999988,
+          "win_rate": 0.5815217391304348
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 2.5,
+          "sl_buffer_pips": 4.0,
+          "rr_target": 1.0,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 85.0,
+          "rsi_short_min": 35.0,
+          "max_gap_pips_m5": 12.0,
+          "max_hold_m5_bars": 252
+        },
+        "objectives": {
+          "n_trades": 192.0,
+          "total_pnl": 1806.90469999999,
+          "win_rate": 0.59375
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.5,
+          "sl_buffer_pips": 3.5,
+          "rr_target": 1.2,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 85.0,
+          "rsi_short_min": 35.0,
+          "max_gap_pips_m5": 12.0,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 194.0,
+          "total_pnl": 2061.585499999992,
+          "win_rate": 0.5824742268041238
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 7.5,
+          "sl_buffer_pips": 1.5,
+          "rr_target": 3.5,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 2,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 1.5,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 194.0,
+          "total_pnl": 2648.337500000014,
+          "win_rate": 0.5463917525773195
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 5.0,
+          "sl_buffer_pips": 8.0,
+          "rr_target": 1.0,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 5,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 20.0,
+          "max_gap_pips_m5": 13.5,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 206.0,
+          "total_pnl": 1334.6411000000062,
+          "win_rate": 0.5776699029126213
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 14.0,
+          "sl_buffer_pips": 5.5,
+          "rr_target": 2.4000000000000004,
+          "min_rr": 0.7999999999999999,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 4.0,
+          "max_hold_m5_bars": 108
+        },
+        "objectives": {
+          "n_trades": 157.0,
+          "total_pnl": 3018.3862399999907,
+          "win_rate": 0.5605095541401274
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 11.0,
+          "sl_buffer_pips": 4.0,
+          "rr_target": 1.0,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 3,
+          "rsi_long_max": 80.0,
+          "rsi_short_min": 25.0,
+          "max_gap_pips_m5": 1.5,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 213.0,
+          "total_pnl": 1375.5389999999807,
+          "win_rate": 0.5774647887323944
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.5,
+          "sl_buffer_pips": 8.0,
+          "rr_target": 1.0,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 2,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 35.0,
+          "max_gap_pips_m5": 14.5,
+          "max_hold_m5_bars": 36
+        },
+        "objectives": {
+          "n_trades": 223.0,
+          "total_pnl": 1413.551800000003,
+          "win_rate": 0.5605381165919282
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 11.0,
+          "sl_buffer_pips": 3.5,
+          "rr_target": 2.4000000000000004,
+          "min_rr": 0.7999999999999999,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 80.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 12.0,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 173.0,
+          "total_pnl": 2653.9936199999956,
+          "win_rate": 0.5664739884393064
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 9.0,
+          "sl_buffer_pips": 7.5,
+          "rr_target": 2.5,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 12.0,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 184.0,
+          "total_pnl": 2481.056599999987,
+          "win_rate": 0.5652173913043478
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 4.5,
+          "sl_buffer_pips": 8.0,
+          "rr_target": 1.2,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 5,
+          "rsi_long_max": 85.0,
+          "rsi_short_min": 30.0,
+          "max_gap_pips_m5": 12.0,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 201.0,
+          "total_pnl": 1775.961500000005,
+          "win_rate": 0.5671641791044776
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 5.0,
+          "sl_buffer_pips": 4.0,
+          "rr_target": 1.2,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 30.0,
+          "max_gap_pips_m5": 12.0,
+          "max_hold_m5_bars": 72
+        },
+        "objectives": {
+          "n_trades": 195.0,
+          "total_pnl": 1888.3775399999995,
+          "win_rate": 0.5743589743589743
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 12.0,
+          "sl_buffer_pips": 4.0,
+          "rr_target": 1.4,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 6,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 12.0,
+          "max_hold_m5_bars": 108
+        },
+        "objectives": {
+          "n_trades": 173.0,
+          "total_pnl": 2288.815039999994,
+          "win_rate": 0.5722543352601156
+        }
+      },
+      {
+        "params": {
+          "min_space_pips": 18.0,
+          "sl_buffer_pips": 8.0,
+          "rr_target": 2.5,
+          "min_rr": 0.7,
+          "sl_lookback_m15": 3,
+          "rsi_long_max": 75.0,
+          "rsi_short_min": 40.0,
+          "max_gap_pips_m5": 5.0,
+          "max_hold_m5_bars": 36
+        },
+        "objectives": {
+          "n_trades": 195.0,
+          "total_pnl": 1897.0417000000016,
+          "win_rate": 0.5692307692307692
+        }
+      }
+    ]
+  },
+  "hyper_phase": {
+    "phase": "hyper",
+    "symbol": "TM_VOLATILITY_75",
+    "n_trials": 100,
+    "best_hyper": {
+      "risk_per_trade": 0.025
+    },
+    "final_params": {
+      "min_space_pips": 4.0,
+      "sl_buffer_pips": 7.5,
+      "rr_target": 1.7000000000000002,
+      "min_rr": 0.7,
+      "sl_lookback_m15": 2,
+      "rsi_long_max": 85.0,
+      "rsi_short_min": 40.0,
+      "max_gap_pips_m5": 14.5,
+      "max_hold_m5_bars": 36,
+      "risk_per_trade": 0.025
+    },
+    "train_metrics": {
+      "total_trades": 210,
+      "winning_trades": 119,
+      "losing_trades": 91,
+      "win_rate": 0.5666666666666667,
+      "total_pnl": 15175.900970000002,
+      "profit_factor": 1.537203803320133,
+      "max_drawdown_pct": 17.19152340312969,
+      "return_pct": 151.75900970000004,
+      "final_balance": 25175.900970000002
+    },
+    "valid_metrics": {
+      "total_trades": 92,
+      "winning_trades": 44,
+      "losing_trades": 48,
+      "win_rate": 0.4782608695652174,
+      "total_pnl": -594.594990000016,
+      "profit_factor": 0.9428908399055188,
+      "max_drawdown_pct": 17.872618999927862,
+      "return_pct": -5.945949900000159,
+      "final_balance": 9405.405009999984
+    },
+    "test_metrics": {
+      "total_trades": 144,
+      "winning_trades": 78,
+      "losing_trades": 66,
+      "win_rate": 0.5416666666666666,
+      "total_pnl": 6145.390810000063,
+      "profit_factor": 1.3699521700023292,
+      "max_drawdown_pct": 19.439571024851706,
+      "return_pct": 61.45390810000063,
+      "final_balance": 16145.390810000063
+    }
+  },
+  "final_best_params": {
+    "min_space_pips": 4.0,
+    "sl_buffer_pips": 7.5,
+    "rr_target": 1.7000000000000002,
+    "min_rr": 0.7,
+    "sl_lookback_m15": 2,
+    "rsi_long_max": 85.0,
+    "rsi_short_min": 40.0,
+    "max_gap_pips_m5": 14.5,
+    "max_hold_m5_bars": 36,
+    "risk_per_trade": 0.025
+  }
+}

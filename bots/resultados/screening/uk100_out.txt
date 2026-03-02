@@ -1,0 +1,5 @@
+Backtest completed (no overlap):
+  Symbol: UK100
+  Validation: trades=95 wr=58.95% pnl=956.21 pf=1.75 dd=3.48%
+  Backtest:   trades=97 wr=50.52% pnl=543.62 pf=1.36 dd=2.75%
+  Output: D:\javie\bot nueva estarategia\bots\resultados\screening\opt_std_uk100.json

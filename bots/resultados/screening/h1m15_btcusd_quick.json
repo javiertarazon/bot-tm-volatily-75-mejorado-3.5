@@ -1,0 +1,219 @@
+{
+  "strategy": "forex_heikin_ashi_multi_temporalidad",
+  "symbol": "BTCUSD",
+  "generated_at": "2026-03-01T03:24:35.074726+00:00",
+  "split_integrity": {
+    "train_validation_no_overlap": true,
+    "validation_test_no_overlap": true
+  },
+  "windows": {
+    "train": {
+      "start_date": "2025-03-14",
+      "end_date": "2025-08-31"
+    },
+    "validation": {
+      "start_date": "2025-09-01",
+      "end_date": "2025-11-30"
+    },
+    "test": {
+      "start_date": "2025-12-01",
+      "end_date": "2026-02-28"
+    }
+  },
+  "config": {
+    "symbol": "BTCUSD",
+    "risk_per_trade": 0.005,
+    "min_space_pips": 25.0,
+    "sl_buffer_pips": 5.0,
+    "rr_target": 1.8,
+    "min_rr": 1.2,
+    "sl_lookback_m15": 3,
+    "rsi_long_max": 70.0,
+    "rsi_short_min": 30.0,
+    "max_gap_pips_m5": 1.0,
+    "max_hold_m5_bars": 72,
+    "allowed_hours_utc": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23",
+    "tune_profile": "quick",
+    "min_trades_train": 5,
+    "equity_max_notional_leverage": 1.0,
+    "tf_mode": "h1_m15"
+  },
+  "best_params_from_train": {
+    "min_space_pips": 5.0,
+    "sl_buffer_pips": 6.0,
+    "rr_target": 1.8,
+    "min_rr": 0.9,
+    "sl_lookback_m15": 2,
+    "rsi_long_max": 70.0,
+    "rsi_short_min": 30.0,
+    "max_gap_pips_m5": 5.0,
+    "max_hold_m5_bars": 48
+  },
+  "train_metrics": {
+    "total_trades": 13,
+    "winning_trades": 4,
+    "losing_trades": 9,
+    "win_rate": 0.3076923076923077,
+    "total_pnl": -51.13104000000385,
+    "profit_factor": 0.8369781925703337,
+    "max_drawdown_pct": 2.215689000000075,
+    "return_pct": -0.5113104000000386,
+    "final_balance": 9948.868959999996
+  },
+  "validation_metrics": {
+    "total_trades": 8,
+    "winning_trades": 3,
+    "losing_trades": 5,
+    "win_rate": 0.375,
+    "total_pnl": -3.397500000002765,
+    "profit_factor": 0.9802153685968482,
+    "max_drawdown_pct": 1.2184311769844642,
+    "return_pct": -0.03397500000002765,
+    "final_balance": 9996.602499999997
+  },
+  "backtest_metrics": {
+    "total_trades": 2,
+    "winning_trades": 1,
+    "losing_trades": 1,
+    "win_rate": 0.5,
+    "total_pnl": -0.6816999999991822,
+    "profit_factor": 0.9851646964606159,
+    "max_drawdown_pct": 0.4595120000000134,
+    "return_pct": -0.006816999999991822,
+    "final_balance": 9999.3183
+  },
+  "validation_trades": [
+    {
+      "side": "SELL",
+      "entry_time": 1756969200,
+      "exit_time": 1757008800,
+      "entry_price": 111226.77,
+      "exit_price": 109558.26000000001,
+      "sl": 112153.72,
+      "tp": 109558.26000000001,
+      "rr": 1.8,
+      "volume": 0.05,
+      "pnl": 83.42549999999974,
+      "reason": "take_profit"
+    },
+    {
+      "side": "SELL",
+      "entry_time": 1757188800,
+      "exit_time": 1757231100,
+      "entry_price": 110313.46,
+      "exit_price": 110618.3,
+      "sl": 111049.70000000001,
+      "tp": 108988.228,
+      "rr": 1.799999999999992,
+      "volume": 0.06,
+      "pnl": -18.29039999999979,
+      "reason": "time_exit"
+    },
+    {
+      "side": "SELL",
+      "entry_time": 1757444400,
+      "exit_time": 1757486700,
+      "entry_price": 110905.79,
+      "exit_price": 111582.52,
+      "sl": 113007.35,
+      "tp": 107122.98199999997,
+      "rr": 1.7999999999999987,
+      "volume": 0.02,
+      "pnl": -13.53460000000021,
+      "reason": "time_exit"
+    },
+    {
+      "side": "BUY",
+      "entry_time": 1758200400,
+      "exit_time": 1758207600,
+      "entry_price": 117368.77,
+      "exit_price": 117062.73,
+      "sl": 117062.73,
+      "tp": 117919.64200000002,
+      "rr": 1.8000000000000096,
+      "volume": 0.16,
+      "pnl": -48.96640000000131,
+      "reason": "stop_loss"
+    },
+    {
+      "side": "BUY",
+      "entry_time": 1759957200,
+      "exit_time": 1759986900,
+      "entry_price": 124089.56,
+      "exit_price": 121986.15,
+      "sl": 121986.15,
+      "tp": 127875.698,
+      "rr": 1.8,
+      "volume": 0.02,
+      "pnl": -42.06820000000007,
+      "reason": "stop_loss"
+    },
+    {
+      "side": "SELL",
+      "entry_time": 1760173200,
+      "exit_time": 1760177700,
+      "entry_price": 112507.77,
+      "exit_price": 110819.54999999999,
+      "sl": 113445.67000000001,
+      "tp": 110819.54999999999,
+      "rr": 1.8,
+      "volume": 0.05,
+      "pnl": 84.4110000000008,
+      "reason": "take_profit"
+    },
+    {
+      "side": "BUY",
+      "entry_time": 1761577200,
+      "exit_time": 1761582600,
+      "entry_price": 115368.16,
+      "exit_price": 114825.22,
+      "sl": 114825.22,
+      "tp": 116345.452,
+      "rr": 1.7999999999999947,
+      "volume": 0.09,
+      "pnl": -48.86460000000021,
+      "reason": "stop_loss"
+    },
+    {
+      "side": "SELL",
+      "entry_time": 1762970400,
+      "exit_time": 1763012700,
+      "entry_price": 102160.87,
+      "exit_price": 102111.85,
+      "sl": 105175.24,
+      "tp": 96735.00399999997,
+      "rr": 1.8000000000000018,
+      "volume": 0.01,
+      "pnl": 0.4901999999998952,
+      "reason": "time_exit"
+    }
+  ],
+  "backtest_trades": [
+    {
+      "side": "BUY",
+      "entry_time": 1767402000,
+      "exit_time": 1767431700,
+      "entry_price": 90134.6,
+      "exit_price": 89560.20999999999,
+      "sl": 89560.20999999999,
+      "tp": 90920.01,
+      "rr": 1.3673810477201376,
+      "volume": 0.08,
+      "pnl": -45.951200000001116,
+      "reason": "stop_loss"
+    },
+    {
+      "side": "BUY",
+      "entry_time": 1768132800,
+      "exit_time": 1768140900,
+      "entry_price": 90604.92,
+      "exit_price": 90727.27,
+      "sl": 90473.11,
+      "tp": 90727.27,
+      "rr": 0.9282300280707684,
+      "volume": 0.37,
+      "pnl": 45.269500000002154,
+      "reason": "take_profit"
+    }
+  ]
+}

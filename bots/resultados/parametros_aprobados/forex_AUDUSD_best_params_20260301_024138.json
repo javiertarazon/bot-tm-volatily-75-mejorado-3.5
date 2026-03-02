@@ -1,0 +1,64 @@
+{
+  "symbol": "AUDUSD",
+  "asset_type": "forex",
+  "generated_at": "2026-03-01T03:36:25.327464+00:00",
+  "windows": {
+    "train": {
+      "start_date": "2024-11-04",
+      "end_date": "2025-04-02"
+    },
+    "validation": {
+      "start_date": "2025-04-03",
+      "end_date": "2025-08-30"
+    },
+    "test": {
+      "start_date": "2025-08-31",
+      "end_date": "2026-02-26"
+    }
+  },
+  "best_params_from_train": {
+    "min_space_pips": 15.0,
+    "sl_buffer_pips": 3.0,
+    "rr_target": 1.4,
+    "min_rr": 1.1,
+    "sl_lookback_m15": 4,
+    "rsi_long_max": 70.0,
+    "rsi_short_min": 25.0,
+    "max_gap_pips_m5": 1.0,
+    "max_hold_m5_bars": 48
+  },
+  "train_metrics": {
+    "total_trades": 54,
+    "winning_trades": 28,
+    "losing_trades": 26,
+    "win_rate": 0.5185185185185185,
+    "total_pnl": 525.3940000000002,
+    "profit_factor": 1.5904630253989815,
+    "max_drawdown_pct": 1.4751884547571341,
+    "return_pct": 5.253940000000002,
+    "final_balance": 10525.394
+  },
+  "validation_metrics": {
+    "total_trades": 47,
+    "winning_trades": 19,
+    "losing_trades": 28,
+    "win_rate": 0.40425531914893614,
+    "total_pnl": -450.29599999999664,
+    "profit_factor": 0.5347076268121526,
+    "max_drawdown_pct": 4.682859999999964,
+    "return_pct": -4.502959999999966,
+    "final_balance": 9549.704000000003
+  },
+  "backtest_metrics": {
+    "total_trades": 33,
+    "winning_trades": 10,
+    "losing_trades": 23,
+    "win_rate": 0.30303030303030304,
+    "total_pnl": -522.5159999999814,
+    "profit_factor": 0.41331866207067075,
+    "max_drawdown_pct": 5.2507422995789,
+    "return_pct": -5.225159999999814,
+    "final_balance": 9477.484000000019
+  },
+  "source_result_file": "D:\\javie\\bot nueva estarategia\\bots\\resultados\\screening\\opt_forex_02_AUDUSD_standard_20260301_024138.json"
+}
